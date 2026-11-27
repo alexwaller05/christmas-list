@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About this list | Alex’s 2026 Christmas List</title>
+  <meta name="description" content="How Alex partnered with Claude to build this year's Christmas list.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Archivo:wght@400;500&family=Archivo+Narrow:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/site.css">
+</head>
+<body>
+  <a class="skip" href="#story">Skip to the story</a>
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="nav__mark" href="./">Alex’s list</a>
+      <nav aria-label="Main">
+        <ul class="nav__links">
+          <li><a href="./#list">The list</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="about-hero">
+      <div class="container">
+        <h1>A different kind of list</h1>
+        <p class="lead">For Christmas this year, I decided to take a different turn on how I presented my list.</p>
+        <div class="actions">
+          <a class="btn" href="./#list">Back to the list</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="partner" id="story" aria-labelledby="partner-head">
+      <div class="container partner__grid">
+        <figure class="well partner__logo">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/b/b0/Claude_AI_symbol.svg" alt="The Claude logo" width="240" height="240">
+          <figcaption>Claude, by Anthropic</figcaption>
+        </figure>
+        <div class="partner__text">
+          <h2 id="partner-head">Built with Claude</h2>
+          <p>Instead of a note on the fridge or a long text thread, I sat down with Claude, an AI assistant made by Anthropic, and described what I wanted: one page, easy to read on a phone, with every gift ranked and its size, color and price spelled out.</p>
+          <p>Claude designed the look, wrote the code and checked each link and size against the store before anything went live. I made the calls. Claude did the building.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="steps" aria-labelledby="steps-head">
+      <div class="container">
+        <h2 id="steps-head">How it came together</h2>
+        <ol class="steps__list">
+          <li><h3>I wrote the list</h3><p>Every item, its link, the size and color, and my own ranking.</p></li>
+          <li><h3>Claude built the site</h3><p>The design, both pages and the code behind them.</p></li>
+          <li><h3>Claude checked the details</h3><p>Each link opened, and each size confirmed as one the store sells.</p></li>
+          <li><h3>GitHub hosts it, free</h3><p>One link to share, updated whenever the list changes.</p></li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__mark">Alex’s 2026 Christmas List</p>
+      <ul class="footer__links">
+        <li><a href="./#list">The list</a></li>
+        <li><a href="about.html" aria-current="page">About</a></li>
+      </ul>
+      <p class="footer__meta">Last updated <!-- UPDATED --></p>
+      <p class="footer__legal">Claude and the Claude logo are trademarks of Anthropic. This is a personal page, not affiliated with or endorsed by Anthropic.</p>
+    </div>
+  </footer>
+</body>
+</html>

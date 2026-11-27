@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alex’s 2026 Christmas List</title>
+  <meta name="description" content="Alex’s 2026 Christmas list, ranked, with sizes, colors, prices and links.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Archivo:wght@400;500&family=Archivo+Narrow:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/site.css">
+</head>
+<body>
+  <a class="skip" href="#list">Skip to the list</a>
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="nav__mark" href="./" aria-current="page">Alex’s list</a>
+      <nav aria-label="Main">
+        <ul class="nav__links">
+          <li><a href="#list">The list</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <h1>Alex’s 2026 Christmas List</h1>
+          <p class="lead">Ranked in order, with the exact size and color for each.</p>
+          <div class="actions">
+            <a class="btn" href="#list">See the list</a>
+            <a class="btn--secondary" href="about.html">How I made this</a>
+          </div>
+        </div>
+        <!-- HERO -->
+      </div>
+    </section>
+
+    <section class="list" id="list" aria-labelledby="list-head">
+      <div class="container">
+        <div class="list__head">
+          <h2 id="list-head">The list, in order</h2>
+          <p class="lead">Number one is what I want most. Each item links straight to the store.</p>
+        </div>
+        <ol class="items" role="list"><!-- ITEMS -->
+        </ol>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="band-head">
+      <div class="container band__inner">
+        <h2 class="band__line" id="band-head">This list was designed and built with Claude.</h2>
+        <a class="btn--secondary btn--on-ink" href="about.html">Read how</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__mark">Alex’s 2026 Christmas List</p>
+      <ul class="footer__links">
+        <li><a href="#list">The list</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+      <p class="footer__meta">Last updated <!-- UPDATED --></p>
+      <!-- CREDITS -->
+    </div>
+  </footer>
+</body>
+</html>
