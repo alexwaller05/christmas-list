@@ -3,37 +3,14 @@
   "items": [
     {
       "rank": 1,
-      "name": "Sample item: cable knit sweater",
-      "store": "Example Store",
-      "url": "https://example.com/sweater",
-      "size": "Medium",
-      "color": "Oatmeal",
-      "price": "$68.00",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Lavoro_a_nodi_su_maglione%2C_fatto_ai_ferri.jpg/960px-Lavoro_a_nodi_su_maglione%2C_fatto_ai_ferri.jpg"
-    },
-    {
-      "rank": 2,
-      "name": "Sample item: hiking boots",
-      "store": "Example Store",
-      "url": "https://example.com/boots",
-      "size": "10.5",
-      "color": "Brown",
-      "price": "$140.00",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Boots_of_a_man.jpg/960px-Boots_of_a_man.jpg"
-    },
-    {
-      "rank": 3,
-      "name": "Sample item: a book, no photo yet",
-      "store": "Example Store",
-      "url": "https://example.com/book",
-      "size": "",
-      "color": "Hardcover",
-      "price": "$27.99",
-      "image": ""
+      "name": "Perth Mélange Performance Quarter-Zip",
+      "store": "Peter Millar",
+      "url": "https://www.petermillar.com/p/perth-melange-performance-quarter-zip/194624265058.html?dwvar_me0ek40b_color=SMO",
+      "size": "M",
+      "color": "Smoke",
+      "price": "$145",
+      "image": "images/peter-millar-quarter-zip.jpg"
     }
   ],
-  "credits": [
-    "<a href=\"https://commons.wikimedia.org/wiki/File:Lavoro_a_nodi_su_maglione,_fatto_ai_ferri.jpg\">PROPOLI87</a> (CC BY-SA 4.0)",
-    "<a href=\"https://commons.wikimedia.org/wiki/File:Boots_of_a_man.jpg\">W.carter</a> (CC0)"
-  ]
+  "credits": []
 }
