@@ -76,7 +76,7 @@
 .item h3 { margin-top: var(--space-xs); }
 .item h3 a { text-decoration: none; }
 .item h3 a:hover { text-decoration: underline; text-decoration-color: var(--color-accent); }
-.item__note { margin-top: var(--space-xs); color: var(--color-ink-2); }
+.item__note { margin-top: var(--space-xs); font: 600 var(--text-sm)/1.5 var(--font-outlier); color: var(--color-muted); }
 .item__action { justify-self: end; }
 
 .facts { margin: var(--space-md) 0 0; max-width: 28rem; }
