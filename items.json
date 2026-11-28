@@ -21,6 +21,16 @@
       "color": "Grey",
       "price": "$14.47",
       "image": "images/gildan-hoodie-grey.jpg"
+    },
+    {
+      "rank": 3,
+      "name": "Gildan Heavy Blend Hooded Sweatshirt",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0777TVG3Z?th=1&psc=1",
+      "size": "Large",
+      "color": "Heather Sport Dark Maroon",
+      "price": "$15.81",
+      "image": "images/gildan-hoodie-maroon.jpg"
     }
   ],
   "credits": []
