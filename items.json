@@ -11,6 +11,16 @@
       "price": "$145",
       "image": "images/peter-millar-quarter-zip.jpg",
       "note": "You can likely find a free shipping code online or on the Peter Millar website"
+    },
+    {
+      "rank": 2,
+      "name": "Gildan Heavy Blend Hooded Sweatshirt",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B002OFQ7GA?th=1&psc=1",
+      "size": "Large",
+      "color": "Grey",
+      "price": "$14.47",
+      "image": "images/gildan-hoodie-grey.jpg"
     }
   ],
   "credits": []
