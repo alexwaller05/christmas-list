@@ -31,6 +31,16 @@
       "color": "Heather Sport Dark Maroon",
       "price": "$15.81",
       "image": "images/gildan-hoodie-maroon.jpg"
+    },
+    {
+      "rank": 4,
+      "name": "Amazon Basics USB-A to Lightning Cable, Nylon Braided",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B082T6GVKJ?th=1&psc=1",
+      "size": "6 feet, 1-Pack",
+      "color": "Dark Gray",
+      "price": "$11.44",
+      "image": "images/amazon-basics-lightning-cable.jpg"
     }
   ],
   "credits": []
