@@ -41,6 +41,17 @@
       "color": "Black",
       "price": "$15.59",
       "image": "images/gildan-hoodie-black.jpg"
+    },
+    {
+      "rank": 5,
+      "name": "Traveler Performance Tailored Fit Golf Chinos",
+      "store": "Jos. A. Bank",
+      "url": "https://www.josbank.com/p/traveler-performance-tailored-fit-cotton-blend-flat-front-golf-chinos",
+      "size": "30x30, Regular",
+      "color": "Navy",
+      "price": "$55.65",
+      "image": "images/jos-a-bank-traveler-chinos-navy.jpg",
+      "note": "The store page opens on Tan, so select Navy and 30x30 before adding to cart"
     }
   ],
   "credits": []
