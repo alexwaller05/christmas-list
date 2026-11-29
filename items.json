@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-29",
   "items": [
     {
       "rank": 1,
@@ -31,6 +31,16 @@
       "color": "Dark Gray",
       "price": "$11.44",
       "image": "images/amazon-basics-lightning-cable.jpg"
+    },
+    {
+      "rank": 4,
+      "name": "Gildan Heavy Blend Hooded Sweatshirt",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B00IJJDLGE?th=1&psc=1",
+      "size": "Large",
+      "color": "Black",
+      "price": "$15.59",
+      "image": "images/gildan-hoodie-black.jpg"
     }
   ],
   "credits": []
